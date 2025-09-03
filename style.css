@@ -1,0 +1,14 @@
+body{
+  background: #1eff00;
+}´
+.btn {
+  background-color: lab(91.09% -58.88 87.26);
+  color: #fff;
+  padding: 15px 20px;
+  border:none;
+  border-radius: 8px;
+  cursor:pointer;
+}
+.btn:hover {
+  background: rgb(0, 238, 255);
+}
